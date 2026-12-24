@@ -18,7 +18,7 @@ export type Profile = {
 export const profile: Profile = {
   name: "김진호",
   bio: "개발자",
-  image: "https://placehold.co/320x320/blue/white/png",
+  image: "https://placehold.co/224x224/orange/white/png",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com/kjinho0012-max" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },

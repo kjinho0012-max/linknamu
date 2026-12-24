@@ -7,7 +7,7 @@ export default function LinkCard({ link }: { link: LinkItem }) {
       href={`/go/${encodeURIComponent(link.id)}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="block w-full rounded-2xl border border-zinc-300 bg-white px-5 py-4 dark:hover:border-zinc-500 text-center font-medium shadow-sm transition hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 dark:border-zinc-700 dark:bg-zinc-900"
+      className="block w-full rounded-3xl border border-white/70 bg-white/45 px-6 py-[18px] text-center text-[15px] font-medium shadow-[0_8px_24px_-12px_rgba(120,70,40,0.25)] backdrop-blur-xl transition duration-300 ease-out hover:-translate-y-px hover:bg-white/65 hover:shadow-[0_12px_28px_-12px_rgba(120,70,40,0.32)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
     >
       {link.title}
     </a>

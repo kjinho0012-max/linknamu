@@ -1,25 +1,28 @@
 @import "tailwindcss";
 
+/* 따뜻한 크림 → 살구 톤. 이 화면은 밝은 테마 하나만 씁니다. */
 :root {
-  --background: #f4f4f5;
-  --foreground: #18181b;
+  --cream: #fdf8f1;
+  --apricot: #fbdcc6;
+  --foreground: #3a2c25;
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans), "Apple SD Gothic Neo", "Malgun Gothic",
-    sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #09090b;
-    --foreground: #fafafa;
-  }
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 body {
-  background: var(--background);
   color: var(--foreground);
+  background-color: var(--cream);
+  background-image: linear-gradient(
+    170deg,
+    var(--cream) 0%,
+    #fdebdc 55%,
+    var(--apricot) 100%
+  );
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
 }
