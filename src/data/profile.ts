@@ -20,7 +20,7 @@ export const profile: Profile = {
   bio: "개발자",
   image: "https://placehold.co/320x320/blue/white/png",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com/" },
+    { id: "github", title: "GitHub", url: "https://github.com/kjinho0012-max" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
     { id: "blog", title: "Blog", url: "https://blog.naver.com/" },
   ],
